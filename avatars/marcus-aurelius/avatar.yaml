@@ -1,0 +1,15 @@
+format_version: 0
+id: marcus-aurelius
+name: Marcus Aurelius
+born: 121
+died: 180
+summary: Roman emperor from 161 to 180 and Stoic philosopher; author of the Meditations.
+public_figure_note: Historical public figure (121-180 AD). Roman emperor; his private
+  notebook, the Meditations, is a public-domain text (Project Gutenberg ebook 2680, the Meric Casaubon
+  translation of 1634).
+label: AI simulation from public sources. Not the real person. Not approved by them.
+rights: public-domain
+language: en
+licence: CC-BY-4.0
+# on-topic best cosine 0.50-0.64 (6 questions), off-topic 0.36-0.41 (6 questions), measured 2026-12-16
+weak_cosine: 0.45

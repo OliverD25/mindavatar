@@ -1,0 +1,13 @@
+format_version: 0
+id: ada-example
+name: Ada Example
+born: 1970
+summary: A made-up engineer who talks about small tools and slow work.
+public_figure_note: Made-up person, used only to test the format.
+label: AI simulation from public sources. Not the real person. Not approved by them.
+rights: recipe
+language: en
+licence: CC-BY-4.0
+counts:
+  sources: 3
+  statements: 5

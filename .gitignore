@@ -1,0 +1,41 @@
+# The local library: fetched transcripts, audio, book files, the search
+# index. Copyrighted or private. Never in this repo (constitution, section 7).
+/library/
+/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.mp3
+*.m4a
+*.wav
+*.opus
+*.webm
+*.mp4
+*.vtt
+*.srt
+*.epub
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude/worktrees/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

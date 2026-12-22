@@ -1,0 +1,8 @@
+{
+  "format_version": 0,
+  "date": "2026-12-22",
+  "questions": 42,
+  "score": 0.6587,
+  "method": "book-passages-v1: written questions about hidden passages of the person's own book; a judge compared each answer with the passage on position, reasoning and facts",
+  "build": "book-v1"
+}

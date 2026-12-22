@@ -1,0 +1,41 @@
+name: Remove an avatar
+description: Ask for a shared avatar to be removed from the public library.
+title: "Remove an avatar: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For the person the avatar is about, their estate, or their representative.
+        The steps are in [docs/removal.md](../blob/main/docs/removal.md).
+
+        This issue is public. Do not write private details or send identity documents.
+  - type: input
+    id: avatar
+    attributes:
+      label: Avatar id or name
+    validations:
+      required: true
+  - type: dropdown
+    id: requester
+    attributes:
+      label: Who is asking
+      options:
+        - The person
+        - Their estate
+        - A representative
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Short statement
+      description: What you ask for, in a few sentences.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I confirm that I am who I selected above and may ask for this removal.
+          required: true

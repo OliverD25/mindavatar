@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mindavatar": {
+      "command": "uv",
+      "args": ["run", "--project", "<path to the mindavatar repo>", "mindavatar", "mcp"]
+    }
+  }
+}

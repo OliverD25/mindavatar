@@ -1,0 +1,8 @@
+#!/bin/sh
+# Blocks a commit that stages fetched content (audio, captions, books, library files).
+if ! uv run python -m mindavatar.core.repo_guard --staged; then
+    echo "" >&2
+    echo "Commit blocked: the files above are fetched content and must stay in the library." >&2
+    echo "Unstage them with: git restore --staged <path>" >&2
+    exit 1
+fi
