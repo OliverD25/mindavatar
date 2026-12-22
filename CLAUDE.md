@@ -15,6 +15,10 @@ Agent-first: yes (see docs/agent-first.md)
 - [docs/architecture.md](docs/architecture.md): how a build and an answer
   work, where data lives, the stack.
 
+- The maintainer's planning files (tasks, the agents' task queue, stage
+  plans) are not in this repository. They live in `../_io/planning/`, next
+  to the checkout, and are never committed here.
+
 ## The rules agents break most easily
 
 - **Never commit fetched content.** Transcripts, audio, book files and the
